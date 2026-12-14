@@ -11,9 +11,9 @@
   - **AI & ML:** Python, LangChain, CrewAI, RAG pipelines, prompt engineering  
 
 - 👨‍💻 Previously:
-  - **AI Developer at PathLLM.ai** – building modular agentic platforms and LLM integrations  
-  - **Backend Engineer at EXALT Technologies (2+ years)**  
-  - **AI Engineer Intern at Bosch Germany** – LLM-based RAG systems engineering  
+  - **AI Developer at PathLLM.ai (2+ years)** – building modular agentic platforms and LLM integrations  
+  - **Backend Engineer at EXALT Technologies (2+ years)** – building full-stack systems using Spring boot and React. 
+  - **AI Engineer Intern at Bosch Germany** – LLM-based RAG systems engineering .
   - **Fullstack Engineer at FALAK Solutions**
 
 - 👯 I’m open to collaborating on **LLM apps, AI automations, and full-stack projects**.
