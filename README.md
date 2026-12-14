@@ -3,7 +3,7 @@
 <h1 align="center">I'm Abdelrahman Abuhelal</h1>
 <h3 align="center">Software & AI Developer from Palestine</h3>
 
-- 🔭 I’m currently working as an **AI Developer**, building **LLM-powered applications, agents, and AI automation tools**.
+- 🔭 I’m currently working as an **AI Engineer**, building **LLM-powered applications, agents**.
   
 - 🌱 My expertise spans **full-stack development** and **AI engineering**, including:
   - **Backend:** Spring Boot, Spring Security, Hibernate, MySQL  
